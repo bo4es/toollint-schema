@@ -1,0 +1,7 @@
+{
+  "name": "toollint-schema",
+  "version": "0.1.0",
+  "type": "module",
+  "author": "Thijs Bakker",
+  "license": "MIT"
+}
