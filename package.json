@@ -1,7 +1,19 @@
 {
   "name": "toollint-schema",
   "version": "0.1.0",
+  "description": "Lint tool-calling JSON schemas for missing required fields.",
   "type": "module",
   "author": "Thijs Bakker",
-  "license": "MIT"
+  "license": "MIT",
+  "bin": {
+    "toollint": "src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/schema.ts && node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test",
+    "start": "node --experimental-strip-types src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
 }
